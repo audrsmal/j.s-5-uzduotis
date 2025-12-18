@@ -1,66 +1,66 @@
 // TASK 1 //
 
-// const getTriangleArea = (base, height) => {
-//   if (typeof base !== "number" || typeof height !== "number") {
-//     return "Base and height must be numbers";
-//   }
-//   if (base <= 0 || height <= 0) {
-//     return "Base and height must be positive values";
-//   } else {
-//     const sum = (base * height) / 2;
-//     return sum;
-//   }
-// };
+const getTriangleArea = (base, height) => {
+  if (typeof base !== "number" || typeof height !== "number") {
+    return "Base and height must be numbers";
+  }
+  if (base <= 0 || height <= 0) {
+    return "Base and height must be positive numbers";
+  } else {
+    const sum = (base * height) / 2;
+    return sum;
+  }
+};
 
-// console.log(getTriangleArea(5, 10));
-// console.log(getTriangleArea(-5, 10));
-// console.log(getTriangleArea("hi", 10));
+console.log(getTriangleArea(5, 10));
+console.log(getTriangleArea(-5, 10));
+console.log(getTriangleArea("asdasd", 10));
 
 // TASK 2 ///
 
-// const getCircleArea = (radius) => {
-//   if (typeof radius !== "number" || radius <= 0) {
-//     return "Radius must be a positive number";
-//   } else {
-//     const sum = Math.PI * (radius * radius);
-//     return sum;
-//   }
-// };
+const getCircleArea = (radius) => {
+  if (typeof radius !== "number" || radius <= 0) {
+    return "Radius must be a positive number";
+  } else {
+    const sum = Math.PI * (radius * radius);
+    return sum;
+  }
+};
 
-// console.log(getCircleArea(5));
-// console.log(getCircleArea(-3));
-// console.log(getCircleArea("hi"));
+console.log(getCircleArea(5));
+console.log(getCircleArea(-3));
+console.log(getCircleArea("asdasd"));
 
 // TASK 3 //
 
-// const getPyramid = (rowNumber) => {
-//   if (typeof rowNumber !== "number" || rowNumber <= 0) {
-//     return "Please provide a positive number";
-//   }
+const getPyramid = (rowNumber) => {
+  if (typeof rowNumber !== "number" || rowNumber <= 0) {
+    return "Please provide a positive number";
+  }
 
-//   for (let i = rowNumber; i > 0; i--) {
-//     console.log("#".repeat(i));
-//   }
-// };
+  for (let i = rowNumber; i > 0; i--) {
+    console.log("#".repeat(i));
+  }
+};
 
-// console.log(getPyramid(7));
+console.log(getPyramid(7));
 
 // TASK 4 //
 
-// const getComb = (rowNumber) => {
-//   if (typeof rowNumber !== "number" || rowNumber <= 0) {
-//     return "Please provide a positive number";
-//   }
-//   for (let i = 0; i < rowNumber; i++) {
-//     if (i % 2 === 0) {
-//       console.log("#".repeat(rowNumber));
-//     } else {
-//       console.log("#");
-//     }
-//   }
-// };
+const getComb = (rowNumber) => {
+  if (typeof rowNumber !== "number" || rowNumber <= 0) {
+    return "Please provide a positive number";
+  }
+  for (let i = 0; i < rowNumber; i++) {
+    if (i % 2 === 0) {
+      console.log("#".repeat(rowNumber));
+    } else {
+      console.log("#");
+    }
+  }
+};
 
-// getComb(6);
+getComb(6);
 
 // TASK 5 //
 
@@ -79,12 +79,19 @@ const randomNumber = (num) => {
 
 console.log(randomNumber(2));
 
-// TASK 6 //
+// // TASK 6 //
 
-const getSquare = (num) => {
-  for (let i = 0; i < num; i++) {
-    console.log("#".repeat(num));
+const getSquare = (numb) => {
+  if (typeof numb !== "number" || numb <= 0) {
+    console.log("Please provide a positive number");
+    return;
+  }
+
+  for (let i = 0; i < numb; i++) {
+    console.log("#".repeat(numb));
   }
 };
 
+getSquare(5);
 getSquare(3);
+getSquare("ssafaf");
